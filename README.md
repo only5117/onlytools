@@ -12,7 +12,7 @@ You type simple numbers. onlytools does the hard part, and never changes your sy
 [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![Platforms](https://img.shields.io/badge/runs%20on-Ubuntu%20%7C%20Debian%20%7C%20Termux-2b7fff)](#-where-it-works)
 [![Open source](https://img.shields.io/badge/open%20source-%E2%9C%93-5ad17a)](LICENSE)
-[![Stars](https://badgen.net/github/stars/only5117/onlytools?icon=github&color=purple)](https://github.com/only5117/onlytools/stargazers)
+[![Stars](https://img.shields.io/github/stars/only5117/onlytools?style=flat&logo=github&color=a66bff&cacheSeconds=300)](https://github.com/only5117/onlytools/stargazers)
 
 [Try demo first](#-try-demo-first) · [Quick start](#-quick-start) · [What you get](#-what-you-get) · [Help](https://only5117.github.io/onlytools/help.html) · [Discord](https://discord.gg/TAhVqtr5JM)
 
