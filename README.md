@@ -7,12 +7,12 @@
 A single bash script that turns 200+ server and terminal jobs — copying websites, hosting WordPress, tunnels, VPNs, game panels, security, backups — into a numbered menu.<br>
 You type simple numbers. onlytools does the hard part, and never changes your system without showing you the steps first.
 
-[![Version](https://img.shields.io/badge/version-9.6.0-a66bff)](https://github.com/only5117/onlytools/blob/main/tools)
-[![Shell](https://img.shields.io/badge/shell-bash-2b7fff)](https://github.com/only5117/onlytools/blob/main/tools)
+[![Version](https://img.shields.io/badge/version-9.6.0-a66bff)](#-new-in-96)
+[![Shell](https://img.shields.io/badge/shell-bash-2b7fff)](https://only5117.github.io/onlytools/help.html)
 [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![Platforms](https://img.shields.io/badge/runs%20on-Ubuntu%20%7C%20Debian%20%7C%20Termux-2b7fff)](#-where-it-works)
-[![Open source](https://img.shields.io/badge/open%20source-%E2%9C%93-5ad17a)](https://github.com/only5117/onlytools)
-[![Stars](https://img.shields.io/github/stars/only5117/onlytools?style=social)](https://github.com/only5117/onlytools/stargazers)
+[![Open source](https://img.shields.io/badge/open%20source-%E2%9C%93-5ad17a)](LICENSE)
+[![Stars](https://badgen.net/github/stars/only5117/onlytools?icon=github&color=purple)](https://github.com/only5117/onlytools/stargazers)
 
 [Try demo first](#-try-demo-first) · [Quick start](#-quick-start) · [What you get](#-what-you-get) · [Help](https://only5117.github.io/onlytools/help.html) · [Discord](https://discord.gg/TAhVqtr5JM)
 
